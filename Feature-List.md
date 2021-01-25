@@ -11,4 +11,4 @@
 # Trips
 - Store and visualize GPS data
 - Trip Photo Album
-- Trip Notes
+- Trip Notes 

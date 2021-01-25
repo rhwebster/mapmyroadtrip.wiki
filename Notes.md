@@ -15,8 +15,10 @@ Login
     - Title
     - Public and Private Option
     - Image of Map Route
-    - Album
+    - Music playlist link(for now)
+    - Photo Album
     - Entries
         - Title
         - (optional) Image
         - Content
+
